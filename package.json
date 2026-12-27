@@ -1,0 +1,9 @@
+{
+  "name": "policy-answer-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A deterministic, evidence-oriented policy answer checker",
+  "type": "module",
+  "scripts": { "start": "node cli.js --demo", "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
