@@ -1,5 +1,6 @@
-node_modules/
-*.log
+__pycache__/
+*.py[cod]
+.venv/
+.runtime/
 .env
 .env.*
-coverage/
